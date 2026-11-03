@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 218 25% 14%;
+    --card: 0 0% 100%;
+    --muted: 220 16% 93%;
+    --muted-foreground: 218 11% 42%;
+    --border: 220 14% 89%;
+    --primary: 168 80% 25%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 168 45% 94%;
+    --destructive: 0 72% 46%;
+  }
+  * { @apply border-border; }
+  html { -webkit-tap-highlight-color: transparent; }
+  body { overflow-x: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
